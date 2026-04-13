@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PayPal Savings Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>PayPal Savings Assistant</h1>
+    </header>
+
+    <!-- Balance Cards -->
+    <div class="cards">
+        <div class="card">
+            <h3>Balance</h3>
+            <p id="balance">$0.00</p>
+        </div>
+        <div class="card">
+            <h3>Saved</h3>
+            <p id="saved">$0.00</p>
+        </div>
+    </div>
+
+    <!-- Transactions List -->
+    <div class="transactions">
+        <h2>Recent Transactions</h2>
+        <ul id="transaction-list"></ul>
+    </div>
+
+    <!-- AI Tips -->
+    <div class="ai-tips">
+        <h2>AI Tips</h2>
+        <p id="ai-advice">Loading...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
